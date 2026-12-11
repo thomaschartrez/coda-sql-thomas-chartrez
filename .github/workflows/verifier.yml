@@ -1,0 +1,20 @@
+# Runs the automatic checks on every push: the report appears in the
+# "Actions" tab (job summary). Same script as on your machine:
+#   bash .verif/verifier.sh
+name: Vérification du projet
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérification automatique (PostgreSQL 18)
+        run: bash .verif/verifier.sh | tee rapport.md
+      - name: Rapport
+        if: always()
+        run: cat rapport.md >> "$GITHUB_STEP_SUMMARY"
