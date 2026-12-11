@@ -16,7 +16,7 @@
 - Une séance a un prix.
 - Une séance a lieu dans une et une seule salle.
 - Une séance projette un film.
-
+- un genre a un nom
 ## Hypothèses
 <!-- Ce que le sujet ne dit pas et que vous avez décidé. Une hypothèse = une
      phrase + pourquoi. Exemple : « Une séance ne projette qu'un film : les
@@ -26,9 +26,13 @@
 - Une séance ne projette qu'un seul film : les doubles programmes sont hors sujet.
 - une seance est soit passées, en cours, ou a venir
 - deux cinemas ne peuvent pas avoir la meme adresse
-- une seance a un nombre de place reserver positif et plus petit que la place de la salle
+- une seance a un nombre de place reserver positif
+- une salle n a qu une seance a la fois
+- un genre est unique
 
 ## Limites connues
 <!-- Ce que votre modèle ne gère pas (encore). -->
 - Les restrictions d'âge des films ne sont pas gérées.
 - Les réductions ne sont pas gérées.
+- une seance a un nombre de places plus petit que la place de la salle
+
